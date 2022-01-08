@@ -1,4 +1,5 @@
 # by Roman Semionoff
+English text is [here](https://github.com/x-ray-romanoff/daily-course-manager/blob/main/README.md).
 ***
 ## Краткое описание
 <Daily Course> создано для руководителей, преподавателей, креаторов практикующих создание и эксплуатацию курсовых программ обучения.
